@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="EXT:md_news_pages_clickcount/Resources/Private/Language/locallang" date="2025-10-10T09:59:13Z" product-name="md_news_pages_clickcount">
+		<header/>
+		<body>
+			<trans-unit id="controllerAction.mdIncreaseCount">
+				<source>Count views</source>
+			</trans-unit>
+
+			<trans-unit id="mdnewspagesclickcount_pagelist.title">
+				<source>Pages by views</source>
+			</trans-unit>
+			<trans-unit id="mdnewspagesclickcount_pagelist.description">
+				<source>List of pages sorted by views/clicks</source>
+			</trans-unit>
+
+			<trans-unit id="pagination.first">
+				<source>First page</source>
+			</trans-unit>
+			<trans-unit id="pagination.prev">
+				<source><![CDATA[&laquo;]]></source>
+			</trans-unit>
+			<trans-unit id="pagination.prevLabel">
+				<source>Previous page</source>
+			</trans-unit>
+			<trans-unit id="pagination.next">
+				<source><![CDATA[&raquo;]]></source>
+			</trans-unit>
+			<trans-unit id="pagination.nextLabel">
+				<source>Next page</source>
+			</trans-unit>
+			<trans-unit id="pagination.last">
+				<source>Last page</source>
+			</trans-unit>
+
+			<trans-unit id="noPages">
+				<source>No pages found.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

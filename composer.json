@@ -1,0 +1,50 @@
+{
+	"name": "mediadreams/md_news_pages_clickcount",
+	"description": "With this TYPO3 extension you are able to count views of pages and ext:news records. You can display a list with most viewed pages/news and delete the statistics automatically with a scheduler task.",
+	"license": "GPL-2.0-or-later",
+	"type": "typo3-cms-extension",
+	"keywords": [
+		"TYPO3",
+		"TYPO3 CMS",
+		"extension",
+		"news",
+		"tx_news",
+		"pages",
+		"count",
+		"views"
+	],
+	"authors": [
+		{
+			"name": "Christoph Daecke",
+			"role": "Developer"
+		}
+	],
+	"support": {
+		"issues": "https://github.com/cdaecke/md_news_pages_clickcount/issues",
+		"source": "https://github.com/cdaecke/md_news_pages_clickcount"
+	},
+	"require": {
+		"georgringer/news": "^11.0 || ^12.0",
+		"typo3/cms-core": "^12.4 || ^13.4"
+	},
+	"conflict": {
+		"mediadreams/md_news_clickcount": "*"
+	},
+	"autoload": {
+		"psr-4": {
+			"Mediadreams\\MdNewsPagesClickcount\\": "Classes"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"typo3/class-alias-loader": true,
+			"typo3/cms-composer-installers": true
+		}
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "md_news_pages_clickcount",
+			"skip-ter-packagist-import": true
+		}
+	}
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>
+                    Sheet Title
+                </sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.doktype>
+                        <label>LLL:EXT:md_news_pages_clickcount/Resources/Private/Language/locallang_db.xlf:settings.doktype</label>
+                        <description>LLL:EXT:md_news_pages_clickcount/Resources/Private/Language/locallang_db.xlf:settings.doktype.description</description>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectMultipleSideBySide</renderType>
+                            <minitems>1</minitems>
+                            <itemsProcFunc>Mediadreams\MdNewsPagesClickcount\Backend\ItemsProcFunc->getDoktype</itemsProcFunc>
+                            <!--
+                            <items type="array">
+                                <item index="1" type="array">
+                                    <label>Option 1</label>
+                                    <value>Erster_Wert</value>
+                                </item>
+                                <item index="2" type="array">
+                                    <label>Option 2</label>
+                                    <value>Zweiter_Wert</value>
+                                </item>
+                            </items>
+                            -->
+                        </config>
+                    </settings.doktype>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

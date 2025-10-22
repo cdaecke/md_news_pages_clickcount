@@ -1,0 +1,21 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Mediadreams\MdNewsPagesClickcount\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
+
+  Mediadreams\MdNewsPagesClickcount\Command\ClearViewsCommand:
+    tags:
+      - name: 'console.command'
+        command: 'mdNewsPagesClickcount:clearViewsCommand'
+        description: 'Clears all view counts for news records'
+
+  Mediadreams\MdNewsPagesClickcount\Command\CleanupLogCommand:
+    tags:
+      - name: 'console.command'
+        command: 'mdNewsPagesClickcount:cleanupLogCommand'
+        description: 'Cleans up the click count log'

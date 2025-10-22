@@ -1,0 +1,15 @@
+plugin.tx_mdnewspagesclickcount_pagelist {
+  view {
+    # cat=plugin.tx_mdnewspagesclickcount_pagelist/file; type=string; label=Path to template root (FE)
+    templateRootPath = EXT:md_news_pages_clickcount/Resources/Private/Templates/
+    # cat=plugin.tx_mdnewspagesclickcount_pagelist/file; type=string; label=Path to template partials (FE)
+    partialRootPath = EXT:md_news_pages_clickcount/Resources/Private/Partials/
+    # cat=plugin.tx_mdnewspagesclickcount_pagelist/file; type=string; label=Path to template layouts (FE)
+    layoutRootPath = EXT:md_news_pages_clickcount/Resources/Private/Layouts/
+  }
+
+  persistence {
+    # cat=plugin.tx_mdnewspagesclickcount_pagelist//a; type=string; label=Default storage PID
+    storagePid =
+  }
+}

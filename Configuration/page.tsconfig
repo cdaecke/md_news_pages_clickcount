@@ -1,0 +1,13 @@
+mod.wizards.newContentElement.wizardItems.common {
+  elements {
+    mdnewspagesclickcount_pagelist {
+      iconIdentifier = md_news_pages_clickcount-plugin-list
+      title = LLL:EXT:md_news_pages_clickcount/Resources/Private/Language/locallang.xlf:mdnewspagesclickcount_pagelist.title
+      description = LLL:EXT:md_news_pages_clickcount/Resources/Private/Language/locallang.xlf:mdnewspagesclickcount_pagelist.description
+      tt_content_defValues {
+        CType = mdnewspagesclickcount_pagelist
+      }
+    }
+  }
+  show := addToList(mdnewspagesclickcount_pagelist)
+}

@@ -1,0 +1,49 @@
+#
+# Plugin configuration for plugin `pagelist`
+# ===================================================
+plugin.tx_mdnewspagesclickcount_pagelist {
+  view {
+    templateRootPaths {
+      0 = EXT:md_news_pages_clickcount/Resources/Private/Templates/
+      1 = {$plugin.tx_mdnewspagesclickcount_pagelist.view.templateRootPath}
+    }
+
+    partialRootPaths {
+      0 = EXT:md_news_pages_clickcount/Resources/Private/Partials/
+      1 = {$plugin.tx_mdnewspagesclickcount_pagelist.view.partialRootPath}
+    }
+
+    layoutRootPaths {
+      0 = EXT:md_news_pages_clickcount/Resources/Private/Layouts/
+      1 = {$plugin.tx_mdnewspagesclickcount_pagelist.view.layoutRootPath}
+    }
+  }
+
+  persistence {
+    #storagePid = {$plugin.tx_mdnewspagesclickcount_pagelist.persistence.storagePid}
+    #recursive = 1
+  }
+
+  features {
+    #skipDefaultArguments = 1
+    # if set to 1, the enable fields are ignored in BE context
+    ignoreAllEnableFieldsInBe = 0
+    # Should be on by default, but can be disabled if all action in the plugin are uncached
+    requireCHashArgumentForActionArguments = 1
+  }
+
+  mvc {
+    #callDefaultActionIfActionCantBeResolved = 1
+  }
+
+  settings {
+    pagination {
+      itemsPerPage = 10
+      maxNumPages = 5
+    }
+  }
+}
+
+// add "mdNewsPagesClickcountCount" to news ordering to allowed properties in news plugin
+//
+plugin.tx_news.settings.orderByAllowed := addToList(mdNewsPagesClickcountCount)
